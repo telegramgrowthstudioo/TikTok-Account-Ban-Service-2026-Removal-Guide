@@ -1,4 +1,4 @@
-# TikTok Account Ban Service: 2026 Removal Guide -v2
+# TikTok Account Ban Service: 2026 Removal Guide
 
 <div align="center">
 
