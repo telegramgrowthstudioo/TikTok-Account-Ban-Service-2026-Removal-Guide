@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### 📞 Contact For Reputation Managment Service
+### 📞 Contact For TikTok Ban Service
 
 <a href="https://t.me/EliteSolutionExpertSupport"><img src="https://img.shields.io/badge/Telegram-Chat_Now-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Chat on Telegram"></a>
 &nbsp;
